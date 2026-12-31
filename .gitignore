@@ -1,0 +1,13 @@
+.build/
+.DS_Store
+Drop Backup.app/
+
+# Local design drafts
+/ssd-drop-*.html
+
+# Local exports and credentials
+*.1pux
+*.zip
+*.keychain-db
+.env
+.env.*
